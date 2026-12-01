@@ -153,7 +153,12 @@ Suggested screenshots:
 Example:
 
 ```markdown
-![](/)
+![SSH Brute-Force Attack using Hydra](screenshots/SSH Brute-Force Attack using Hydra .png)
+![SSH Brute-Force Attack 2 using Hydra](screenshots/SSH Brute-Force Attack using Hydra 2.png)
+![01-splunk-data-sources-overview](screenshots/01-splunk-data-sources-overview.png)
+![02-splunk-attacker-ip-extraction](screenshots/02-splunk-attacker-ip-extraction.png)
+![03-splunk-attacker-ip-extraction](screenshots/03-splunk-attacker-ip-extraction.png)
+![04-splunk-failed-ssh-login-investigation](screenshots/04-splunk-failed-ssh-login-investigation.png)
 ![](/)
 ![](/)
 ![](/)
