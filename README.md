@@ -153,8 +153,13 @@ Suggested screenshots:
 Example:
 
 ```markdown
+![](/)
+![](/)
+![](/)
+![](/)
+![](/)
 ![SSH Simulation](screenshots/ssh-simulation.png)
-
+![](/)
 ![Failed Login Investigation](screenshots/failed-login.png)
 
 ![Successful Login Investigation](screenshots/successful-login.png)
