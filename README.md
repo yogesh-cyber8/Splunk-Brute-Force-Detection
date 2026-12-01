@@ -27,8 +27,8 @@ This hands-on lab helped me understand how a SOC Analyst monitors authentication
 
 | Description | IP Address |
 |---|---|
-| Kali Linux (Source) | `192.168.40.130` |
-| Windows 10 (Target) | `192.168.40.129` |
+| Kali Linux (Source) | `192.168.44.128` |
+| Windows 10 (Target) | `192.168.44.129` |
 | Target Username | `hp` |
 
 ## Attack Simulation
@@ -45,7 +45,7 @@ The simulation included:
 **SSH connection command:**
 
 ```bash
-ssh hp@192.168.40.129
+ssh hp@192.168.44.129
 ```
 
 ## Log Investigation in Splunk
