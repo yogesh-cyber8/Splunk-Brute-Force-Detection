@@ -165,7 +165,6 @@ Example:
 ![08-splunk-post-compromise-command-analysis](screenshots/08-splunk-post-compromise-command-analysis.png)
 ![09-splunk-user-post-compromise-verification](screenshots/09-splunk-user-post-compromise-verification.png)
 
-
 ## Conclusion
 
 This project provided hands-on experience with SSH authentication monitoring and SIEM-based investigation.
