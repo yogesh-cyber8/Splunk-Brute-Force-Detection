@@ -159,16 +159,12 @@ Example:
 ![02-splunk-attacker-ip-extraction](screenshots/02-splunk-attacker-ip-extraction.png)
 ![03-splunk-attacker-ip-extraction](screenshots/03-splunk-attacker-ip-extraction.png)
 ![04-splunk-failed-ssh-login-investigation](screenshots/04-splunk-failed-ssh-login-investigation.png)
-![](/)
-![](/)
-![](/)
-![](/)
-![SSH Simulation](screenshots/ssh-simulation.png)
-![](/)
-![Failed Login Investigation](screenshots/failed-login.png)
+![05-splunk-successful-ssh-compromise-confirmation](screenshots/05-splunk-successful-ssh-compromise-confirmation.png)
+![06-splunk-ssh-attack-timeline-summary](screenshots/06-splunk-ssh-attack-timeline-summary.png)
+![07-splunk-targeted-username-analysis.png](screenshots/07-splunk-targeted-username-analysis.png)
+![08-splunk-post-compromise-command-analysis](screenshots/08-splunk-post-compromise-command-analysis.png)
+![09-splunk-user-post-compromise-verification](screenshots/09-splunk-user-post-compromise-verification.png)
 
-![Successful Login Investigation](screenshots/successful-login.png)
-```
 
 ## Conclusion
 
