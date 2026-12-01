@@ -1,4 +1,4 @@
-# Splunk-Brute-Force-Detection
+# SSH Brute-Force Attack Simulation and Authentication Investigation
 SOC L1 Practical Project – SSH Brute Force Attack Detection and Investigation Using Splunk SIEM.
 
 SSH Brute Force Attack Detection & Investigation Using Splunk
